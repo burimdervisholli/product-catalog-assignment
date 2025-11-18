@@ -1,0 +1,22 @@
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import ProductsPage from "./pages/ProductsPage";
+import AboutPage from "./pages/AboutPage";
+import Navigation from "./components/Navigation";
+
+function App() {
+  return (
+    <>
+      <main>
+        <Router>
+          <Navigation />
+          <Routes>
+            <Route path="/" element={<ProductsPage />} />
+            <Route path="/about" element={<AboutPage />} />
+          </Routes>
+        </Router>
+      </main>
+    </>
+  );
+}
+
+export default App;
